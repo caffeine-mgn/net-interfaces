@@ -19,7 +19,7 @@ JS and Wasm are intentionally not supported.
 | Linux | `linuxX64`, `linuxArm64` |
 | Windows | `mingwX64` |
 | Android Native | `androidNativeArm32`, `androidNativeArm64`, `androidNativeX64`, `androidNativeX86` |
-| macOS | `macosArm64` |
+| macOS | `macosArm64`, `macosX64` |
 | iOS | `iosArm64`, `iosSimulatorArm64`, `iosX64` |
 | tvOS | `tvosArm64`, `tvosSimulatorArm64` |
 | watchOS | `watchosArm32`, `watchosArm64`, `watchosSimulatorArm64` |

@@ -115,6 +115,7 @@ kotlin {
     androidNativeX86()
 
     macosArm64()
+    macosX64()
     iosX64()
     iosArm64()
     iosSimulatorArm64()
